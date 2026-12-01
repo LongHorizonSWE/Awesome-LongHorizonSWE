@@ -9,23 +9,25 @@ export const SURVEY = {
   title: "Long-Horizon Software Engineering Agents",
   subtitle: "From Tasks to Projects",
   year: 2026,
-  // [name, affiliation numbers, marks] — "*" equal contribution, "†" corresponding author
+  // [name, affiliation numbers, marks] — "†" corresponding author
   authors: [
-    ["Meng Luo", [1], "*"],
-    ["Yanlin Li", [1], "*"],
+    ["Yanlin Li", [1]],
+    ["Tianjie Ju", [1]],
     ["Kaixin Li", [1]],
     ["Yuchen Tian", [2]],
     ["Shidong Cao", [2]],
+    ["Zhiyong Huang", [1]],
     ["Yanyu Chen", [3]],
     ["Xiangru Jian", [4]],
     ["Yan Yang", [5]],
     ["Pengfei Zhou", [1]],
+    ["Meng Luo", [1]],
     ["Ziyang Luo", [2]],
     ["Hongzhan Lin", [1], "†"],
   ],
   affiliations: ["NUS", "HKBU", "CUHK", "UWaterloo", "ANU"],
-  contact: ["mluo@u.nus.edu", "danielhzlin@nus.edu.sg"],
-  bibtexKey: "luo2026longhorizonswe",
+  contact: ["yanlin.li@u.nus.edu", "danielhzlin@nus.edu.sg"],
+  bibtexKey: "li2026longhorizonswe",
 };
 
 export const ABOUT = [

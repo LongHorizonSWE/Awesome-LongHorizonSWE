@@ -8,9 +8,9 @@
   <a href="#references"><img src="https://img.shields.io/static/v1?label=&amp;message=439+references&amp;color=356887&amp;style=flat-square" alt="439 references" height="18"></a>
   <a href="https://awesome.re"><img src="https://awesome.re/badge-flat2.svg" alt="Awesome" height="18"></a>
 
-  <p>Meng&nbsp;Luo<sup>1*</sup> · Yanlin&nbsp;Li<sup>1*</sup> · Kaixin&nbsp;Li<sup>1</sup> · Yuchen&nbsp;Tian<sup>2</sup> · Shidong&nbsp;Cao<sup>2</sup> · Yanyu&nbsp;Chen<sup>3</sup> · Xiangru&nbsp;Jian<sup>4</sup> · Yan&nbsp;Yang<sup>5</sup> · Pengfei&nbsp;Zhou<sup>1</sup> · Ziyang&nbsp;Luo<sup>2</sup> · Hongzhan&nbsp;Lin<sup>1†</sup></p>
+  <p>Yanlin&nbsp;Li<sup>1</sup> · Tianjie&nbsp;Ju<sup>1</sup> · Kaixin&nbsp;Li<sup>1</sup> · Yuchen&nbsp;Tian<sup>2</sup> · Shidong&nbsp;Cao<sup>2</sup> · Zhiyong&nbsp;Huang<sup>1</sup> · Yanyu&nbsp;Chen<sup>3</sup> · Xiangru&nbsp;Jian<sup>4</sup> · Yan&nbsp;Yang<sup>5</sup> · Pengfei&nbsp;Zhou<sup>1</sup> · Meng&nbsp;Luo<sup>1</sup> · Ziyang&nbsp;Luo<sup>2</sup> · Hongzhan&nbsp;Lin<sup>1†</sup></p>
   <p><sub><sup>1</sup>&nbsp;NUS &nbsp;·&nbsp; <sup>2</sup>&nbsp;HKBU &nbsp;·&nbsp; <sup>3</sup>&nbsp;CUHK &nbsp;·&nbsp; <sup>4</sup>&nbsp;UWaterloo &nbsp;·&nbsp; <sup>5</sup>&nbsp;ANU</sub></p>
-  <p><sub>* Equal contribution &nbsp;·&nbsp; † Corresponding author &nbsp;·&nbsp; <a href="mailto:mluo@u.nus.edu">mluo@u.nus.edu</a>, <a href="mailto:danielhzlin@nus.edu.sg">danielhzlin@nus.edu.sg</a></sub></p>
+  <p><sub>† Corresponding author &nbsp;·&nbsp; <a href="mailto:yanlin.li@u.nus.edu">yanlin.li@u.nus.edu</a>, <a href="mailto:danielhzlin@nus.edu.sg">danielhzlin@nus.edu.sg</a></sub></p>
 </div>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/icons/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/readme/icons/about-light.svg"><img src="assets/readme/icons/about-light.svg" alt="" width="36" align="left"></picture>
@@ -876,9 +876,9 @@ Thanks to everyone who has improved the project.
 If you find the survey or the reference list useful, please cite:
 
 ```bibtex
-@misc{luo2026longhorizonswe,
+@misc{li2026longhorizonswe,
   title        = {Long-Horizon Software Engineering Agents: From Tasks to Projects},
-  author       = {Luo, Meng and Li, Yanlin and Li, Kaixin and Tian, Yuchen and Cao, Shidong and Chen, Yanyu and Jian, Xiangru and Yang, Yan and Zhou, Pengfei and Luo, Ziyang and Lin, Hongzhan},
+  author       = {Li, Yanlin and Ju, Tianjie and Li, Kaixin and Tian, Yuchen and Cao, Shidong and Huang, Zhiyong and Chen, Yanyu and Jian, Xiangru and Yang, Yan and Zhou, Pengfei and Luo, Meng and Luo, Ziyang and Lin, Hongzhan},
   year         = {2026},
   howpublished = {\url{https://github.com/LongHorizonSWE/Awesome-LongHorizonSWE}},
   note         = {Manuscript}

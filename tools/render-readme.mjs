@@ -163,7 +163,7 @@ export function renderReadme(references) {
         .join(" · ") +
       "</p>",
     `  <p><sub>${SURVEY.affiliations.map((name, i) => `<sup>${i + 1}</sup>&nbsp;${html(name).replaceAll(" ", "&nbsp;")}`).join(" &nbsp;·&nbsp; ")}</sub></p>`,
-    `  <p><sub>* Equal contribution &nbsp;·&nbsp; † Corresponding author &nbsp;·&nbsp; ${SURVEY.contact.map((email) => `<a href="mailto:${email}">${email}</a>`).join(", ")}</sub></p>`,
+    `  <p><sub>† Corresponding author &nbsp;·&nbsp; ${SURVEY.contact.map((email) => `<a href="mailto:${email}">${email}</a>`).join(", ")}</sub></p>`,
     "</div>",
     "",
   );
