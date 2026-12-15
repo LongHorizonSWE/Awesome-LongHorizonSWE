@@ -3,6 +3,8 @@
 
 export const SITE_URL = "https://LongHorizonSWE.github.io/";
 export const REPO_URL = "https://github.com/LongHorizonSWE/Awesome-LongHorizonSWE";
+export const ARXIV_ID = "2612.21569";
+export const ARXIV_URL = `https://arxiv.org/abs/${ARXIV_ID}`;
 export const WEBSITE_REPO_URL = "https://github.com/LongHorizonSWE/LongHorizonSWE.github.io";
 
 export const SURVEY = {
@@ -156,12 +158,13 @@ export function surveyBibtex() {
     })
     .join(" and ");
   return [
-    `@misc{${SURVEY.bibtexKey},`,
-    `  title        = {${SURVEY.title}: ${SURVEY.subtitle}},`,
-    `  author       = {${authors}},`,
-    `  year         = {${SURVEY.year}},`,
-    `  howpublished = {\\url{${REPO_URL}}},`,
-    "  note         = {Manuscript}",
+    `@article{${SURVEY.bibtexKey},`,
+    // Title as listed on arXiv
+    `  title   = {${SURVEY.subtitle}: ${SURVEY.title}},`,
+    `  author  = {${authors}},`,
+    `  journal = {arXiv preprint arXiv:${ARXIV_ID}},`,
+    `  year    = {${SURVEY.year}},`,
+    `  url     = {${ARXIV_URL}}`,
     "}",
   ].join("\n");
 }

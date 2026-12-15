@@ -23,6 +23,8 @@ import {
   SURVEY,
   TEASER_ALT,
   WEBSITE_REPO_URL,
+  ARXIV_ID,
+  ARXIV_URL,
   surveyBibtex,
 } from "./readme-content.mjs";
 
@@ -153,6 +155,7 @@ export function renderReadme(references) {
     "",
     "  <p><strong><em>⭐ Star us if you find this useful!</em></strong></p>",
     "",
+    `  <a href="${ARXIV_URL}">${badge(`arXiv ${ARXIV_ID}`, "b31b1b")}</a>`,
     `  <a href="${SITE_URL}">${badge("Project website", "176b69")}</a>`,
     `  <a href="#references">${badge(`${references.length} references`, "356887")}</a>`,
     '  <a href="https://awesome.re"><img src="https://awesome.re/badge-flat2.svg" alt="Awesome" height="18"></a>',
@@ -199,7 +202,7 @@ export function renderReadme(references) {
     "",
     `<p align="center">${more.map((title) => `<a href="#${anchor(title)}">${html(title)}</a>`).join(" &nbsp;·&nbsp; ")}</p>`,
     "",
-    `<p align="center"><sub>Survey resources: <a href="${REPO_URL}">Awesome-LongHorizonSWE</a> &nbsp;·&nbsp; Website: <a href="${WEBSITE_REPO_URL}">LongHorizonSWE.github.io</a></sub></p>`,
+    `<p align="center"><sub>Paper: <a href="${ARXIV_URL}">arXiv:${ARXIV_ID}</a> &nbsp;·&nbsp; Survey resources: <a href="${REPO_URL}">Awesome-LongHorizonSWE</a> &nbsp;·&nbsp; Website: <a href="${WEBSITE_REPO_URL}">LongHorizonSWE.github.io</a></sub></p>`,
     "",
     "---",
     "",

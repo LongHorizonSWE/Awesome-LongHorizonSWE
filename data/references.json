@@ -3187,25 +3187,6 @@
     "doi": ""
   },
   {
-    "id": "arxiv260102669",
-    "title": "Towards Comprehensive Stage-wise Benchmarking of Large Language Models in Fact-Checking",
-    "authors": [
-      "Hongzhan Lin",
-      "Zixin Chen",
-      "Zhiqi Shen",
-      "Ziyang Luo",
-      "Zhen Ye",
-      "Jing Ma",
-      "Tat-Seng Chua",
-      "Guandong Xu"
-    ],
-    "year": 2026,
-    "venue": "arXiv",
-    "type": "preprint",
-    "url": "https://arxiv.org/abs/2601.02669",
-    "doi": ""
-  },
-  {
     "id": "arxiv260104171",
     "title": "Agentic Rubrics as Contextual Verifiers for SWE Agents",
     "authors": [
@@ -6659,27 +6640,6 @@
     "doi": ""
   },
   {
-    "id": "arxiv260916679",
-    "title": "AI for Games in the Foundation Model Era",
-    "authors": [
-      "Meng Luo",
-      "Yanlin Li",
-      "Hao Li",
-      "Hongzhan Lin",
-      "Pengfei Zhou",
-      "Tianjie Ju",
-      "Ran Zhang",
-      "Yeying Jin",
-      "Mong-Li Lee",
-      "Wynne Hsu"
-    ],
-    "year": 2026,
-    "venue": "arXiv",
-    "type": "preprint",
-    "url": "https://arxiv.org/abs/2609.16679",
-    "doi": ""
-  },
-  {
     "id": "arxiv260917598",
     "title": "Not All Agents Are Equal: Code Quality and Post-Merge Maintenance Across Five Autonomous Coding Agents in the Wild",
     "authors": [
@@ -7137,29 +7097,6 @@
     "doi": ""
   },
   {
-    "id": "arxiv261029677",
-    "title": "Toward Recursive Self-Improvement in Physical AI",
-    "authors": [
-      "Meng Luo",
-      "Zechen Bai",
-      "Shanqing Xu",
-      "Yanlin Li",
-      "Kaixin Li",
-      "Mengchen Qian",
-      "Weifeng Lu",
-      "Ran Zhang",
-      "Yingtian Zou",
-      "Ziyang Luo",
-      "Wei Chen",
-      "Hongzhan Lin"
-    ],
-    "year": 2026,
-    "venue": "arXiv",
-    "type": "preprint",
-    "url": "https://arxiv.org/abs/2610.29677",
-    "doi": ""
-  },
-  {
     "id": "arxiv261031118",
     "title": "ProductWebBench: Evaluating Website Continuity Beyond Task Completion",
     "authors": [
@@ -7325,22 +7262,6 @@
     "doi": ""
   },
   {
-    "id": "cao2026diffcot",
-    "title": "DiffCoT: Diffusion-styled Chain-of-Thought Reasoning in LLMs",
-    "authors": [
-      "Shidong Cao",
-      "Hongzhan Lin",
-      "Yuxuan Gu",
-      "Ziyang Luo",
-      "Jing Ma"
-    ],
-    "year": 2026,
-    "venue": "Findings of the Association for Computational Linguistics: ACL 2026",
-    "type": "conference",
-    "url": "https://aclanthology.org/2026.findings-acl.1939/",
-    "doi": "10.18653/v1/2026.findings-acl.1939"
-  },
-  {
     "id": "chen2021evaluating",
     "title": "Evaluating Large Language Models Trained on Code",
     "authors": [
@@ -7361,42 +7282,6 @@
     "type": "preprint",
     "url": "https://arxiv.org/abs/2107.03374v2",
     "doi": ""
-  },
-  {
-    "id": "chen2025adammeme",
-    "title": "AdamMeme: Adaptively Probe the Reasoning Capacity of Multimodal Large Language Models on Harmfulness",
-    "authors": [
-      "Zixin Chen",
-      "Hongzhan Lin",
-      "Kaixin Li",
-      "Ziyang Luo",
-      "Zhen Ye",
-      "Guang Chen",
-      "Zhiyong Huang",
-      "Jing Ma"
-    ],
-    "year": 2025,
-    "venue": "Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
-    "type": "conference",
-    "url": "https://aclanthology.org/2025.acl-long.213/",
-    "doi": "10.18653/v1/2025.acl-long.213"
-  },
-  {
-    "id": "chen2025memearena",
-    "title": "MemeArena: Automating Context-Aware Unbiased Evaluation of Harmfulness Understanding for Multimodal Large Language Models",
-    "authors": [
-      "Zixin Chen",
-      "Hongzhan Lin",
-      "Kaixin Li",
-      "Ziyang Luo",
-      "Yayue Deng",
-      "Jing Ma"
-    ],
-    "year": 2025,
-    "venue": "2025 Conference on Empirical Methods in Natural Language Processing",
-    "type": "conference",
-    "url": "https://aclanthology.org/2025.emnlp-main.890/",
-    "doi": "10.18653/v1/2025.emnlp-main.890"
   },
   {
     "id": "digJohnson2006apiEvolution",
@@ -7531,23 +7416,6 @@
     "doi": "10.1145/2970276.2970358"
   },
   {
-    "id": "huang2024lmmagents",
-    "title": "Towards Low-Resource Harmful Meme Detection with LMM Agents",
-    "authors": [
-      "Jianzhao Huang",
-      "Hongzhan Lin",
-      "Ziyan Liu",
-      "Ziyang Luo",
-      "Guang Chen",
-      "Jing Ma"
-    ],
-    "year": 2024,
-    "venue": "2024 Conference on Empirical Methods in Natural Language Processing",
-    "type": "conference",
-    "url": "https://aclanthology.org/2024.emnlp-main.136/",
-    "doi": "10.18653/v1/2024.emnlp-main.136"
-  },
-  {
     "id": "jansenBosch2005decisions",
     "title": "Software Architecture as a Set of Architectural Design Decisions",
     "authors": [
@@ -7663,60 +7531,6 @@
     "type": "conference",
     "url": "https://arxiv.org/abs/2305.20050v1",
     "doi": ""
-  },
-  {
-    "id": "lin2024explainhm",
-    "title": "Towards Explainable Harmful Meme Detection through Multimodal Debate between Large Language Models",
-    "authors": [
-      "Hongzhan Lin",
-      "Ziyang Luo",
-      "Wei Gao",
-      "Jing Ma",
-      "Bo Wang",
-      "Ruichao Yang"
-    ],
-    "year": 2024,
-    "venue": "ACM on Web Conference 2024",
-    "type": "conference",
-    "url": "https://doi.org/10.1145/3589334.3645381",
-    "doi": "10.1145/3589334.3645381"
-  },
-  {
-    "id": "lin2025factaudit",
-    "title": "FACT-AUDIT: An Adaptive Multi-Agent Framework for Dynamic Fact-Checking Evaluation of Large Language Models",
-    "authors": [
-      "Hongzhan Lin",
-      "Yang Deng",
-      "Yuxuan Gu",
-      "Wenxuan Zhang",
-      "Jing Ma",
-      "See-Kiong Ng",
-      "Tat-Seng Chua"
-    ],
-    "year": 2025,
-    "venue": "Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
-    "type": "conference",
-    "url": "https://aclanthology.org/2025.acl-long.17/",
-    "doi": "10.18653/v1/2025.acl-long.17"
-  },
-  {
-    "id": "lin2026explainhmplus",
-    "title": "ExplainHM++: Explainable Harmful Meme Detection With Retrieval-Augmented Debate Between Large Multimodal Models",
-    "authors": [
-      "Hongzhan Lin",
-      "Wei Gao",
-      "Jing Ma",
-      "Yang Deng",
-      "Ziyang Luo",
-      "Bo Wang",
-      "Ruichao Yang",
-      "Tat-Seng Chua"
-    ],
-    "year": 2026,
-    "venue": "IEEE Transactions on Knowledge and Data Engineering",
-    "type": "journal",
-    "url": "https://doi.org/10.1109/TKDE.2025.3637552",
-    "doi": "10.1109/TKDE.2025.3637552"
   },
   {
     "id": "luo2014FlakyTests",
@@ -8117,26 +7931,6 @@
     "doi": "10.1109/tse.2016.2521368"
   },
   {
-    "id": "yang2026dialectical",
-    "title": "Dialectical Structured Reasoning for Explainable Multimodal Fake News Detection",
-    "authors": [
-      "Ruichao Yang",
-      "Yufan Bian",
-      "Wei Gao",
-      "Bo-Wen Zhang",
-      "Jing Ma",
-      "Hongzhan Lin",
-      "Ziyang Luo",
-      "Xiaobin Zhu",
-      "Xu-Cheng Yin"
-    ],
-    "year": 2026,
-    "venue": "Findings of the Association for Computational Linguistics: ACL 2026",
-    "type": "conference",
-    "url": "https://aclanthology.org/2026.findings-acl.1601/",
-    "doi": "10.18653/v1/2026.findings-acl.1601"
-  },
-  {
     "id": "yoo2012RegressionTestingSurvey",
     "title": "Regression Testing Minimization, Selection and Prioritization: A Survey",
     "authors": [
@@ -8148,24 +7942,5 @@
     "type": "journal",
     "url": "https://doi.org/10.1002/stvr.430",
     "doi": "10.1002/stvr.430"
-  },
-  {
-    "id": "zeng2025mmcritic",
-    "title": "MM-CRITIC: A Holistic Evaluation of Large Multimodal Models as Multimodal Critique",
-    "authors": [
-      "Gailun Zeng",
-      "Ziyang Luo",
-      "Hongzhan Lin",
-      "Yuchen Tian",
-      "Kaixin Li",
-      "Ziyang Gong",
-      "Jianxiong Guo",
-      "Jing Ma"
-    ],
-    "year": 2025,
-    "venue": "Findings of the Association for Computational Linguistics: EMNLP 2025",
-    "type": "conference",
-    "url": "https://aclanthology.org/2025.findings-emnlp.733/",
-    "doi": "10.18653/v1/2025.findings-emnlp.733"
   }
 ]

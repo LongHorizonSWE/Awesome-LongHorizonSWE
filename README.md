@@ -4,8 +4,9 @@
 
   <p><strong><em>⭐ Star us if you find this useful!</em></strong></p>
 
+  <a href="https://arxiv.org/abs/2612.21569"><img src="https://img.shields.io/static/v1?label=&amp;message=arXiv+2612.21569&amp;color=b31b1b&amp;style=flat-square" alt="arXiv 2612.21569" height="18"></a>
   <a href="https://LongHorizonSWE.github.io/"><img src="https://img.shields.io/static/v1?label=&amp;message=Project+website&amp;color=176b69&amp;style=flat-square" alt="Project website" height="18"></a>
-  <a href="#references"><img src="https://img.shields.io/static/v1?label=&amp;message=439+references&amp;color=356887&amp;style=flat-square" alt="439 references" height="18"></a>
+  <a href="#references"><img src="https://img.shields.io/static/v1?label=&amp;message=427+references&amp;color=356887&amp;style=flat-square" alt="427 references" height="18"></a>
   <a href="https://awesome.re"><img src="https://awesome.re/badge-flat2.svg" alt="Awesome" height="18"></a>
 
   <p>Yanlin&nbsp;Li<sup>1</sup> · Tianjie&nbsp;Ju<sup>1</sup> · Kaixin&nbsp;Li<sup>1</sup> · Yuchen&nbsp;Tian<sup>2</sup> · Shidong&nbsp;Cao<sup>2</sup> · Zhiyong&nbsp;Huang<sup>1</sup> · Yanyu&nbsp;Chen<sup>3</sup> · Xiangru&nbsp;Jian<sup>4</sup> · Yan&nbsp;Yang<sup>5</sup> · Pengfei&nbsp;Zhou<sup>1</sup> · Meng&nbsp;Luo<sup>1</sup> · Ziyang&nbsp;Luo<sup>2</sup> · Hongzhan&nbsp;Lin<sup>1†</sup></p>
@@ -84,7 +85,7 @@ The survey makes three contributions:
 
 <p align="center"><a href="#from-tasks-to-projects">From tasks to projects</a> &nbsp;·&nbsp; <a href="#references">References</a> &nbsp;·&nbsp; <a href="#contributing">Contributing</a> &nbsp;·&nbsp; <a href="#contributors">Contributors</a> &nbsp;·&nbsp; <a href="#citation">Citation</a> &nbsp;·&nbsp; <a href="#star-history">Star history</a> &nbsp;·&nbsp; <a href="#repository-layout">Repository layout</a></p>
 
-<p align="center"><sub>Survey resources: <a href="https://github.com/LongHorizonSWE/Awesome-LongHorizonSWE">Awesome-LongHorizonSWE</a> &nbsp;·&nbsp; Website: <a href="https://github.com/LongHorizonSWE/LongHorizonSWE.github.io">LongHorizonSWE.github.io</a></sub></p>
+<p align="center"><sub>Paper: <a href="https://arxiv.org/abs/2612.21569">arXiv:2612.21569</a> &nbsp;·&nbsp; Survey resources: <a href="https://github.com/LongHorizonSWE/Awesome-LongHorizonSWE">Awesome-LongHorizonSWE</a> &nbsp;·&nbsp; Website: <a href="https://github.com/LongHorizonSWE/LongHorizonSWE.github.io">LongHorizonSWE.github.io</a></sub></p>
 
 ---
 
@@ -211,11 +212,11 @@ The problems that no current method or benchmark solves, with what is known abou
 
 ## References
 
-439 bibliographic records cited by the survey, ordered from newest to oldest. Badges give the venue or record type. Inclusion does not imply that a work evaluates continuing projects.
+427 bibliographic records cited by the survey, ordered from newest to oldest. Badges give the venue or record type. Inclusion does not imply that a work evaluates continuing projects.
 
 | Conference | Journal | Preprint | Book | Other |
 | ---: | ---: | ---: | ---: | ---: |
-| 93 | 11 | 320 | 1 | 14 |
+| 85 | 10 | 317 | 1 | 14 |
 
 <img src="https://img.shields.io/static/v1?label=&amp;message=Conference&amp;color=356887&amp;style=flat-square" alt="Conference" height="18"> <img src="https://img.shields.io/static/v1?label=&amp;message=Journal&amp;color=176b69&amp;style=flat-square" alt="Journal" height="18"> <img src="https://img.shields.io/static/v1?label=&amp;message=Preprint&amp;color=a74743&amp;style=flat-square" alt="Preprint" height="18"> <img src="https://img.shields.io/static/v1?label=&amp;message=Book&amp;color=9a682d&amp;style=flat-square" alt="Book" height="18"> <img src="https://img.shields.io/static/v1?label=&amp;message=Other&amp;color=596367&amp;style=flat-square" alt="Other" height="18">
 
@@ -251,7 +252,6 @@ The problems that no current method or benchmark solves, with what is known abou
 - AgentSpec: Customizable Runtime Enforcement for Safe and Reliable LLM Agents. [[paper](<https://arxiv.org/abs/2503.18666v3>)] <img src="https://img.shields.io/static/v1?label=&amp;message=ICSE&amp;color=356887&amp;style=flat-square" alt="IEEE/ACM 48th International Conference on Software Engineering" height="18">
 - Agyn: A Multi-Agent System for Team-Based Autonomous Software Engineering. [[paper](<https://arxiv.org/abs/2602.01465v2>)] <img src="https://img.shields.io/static/v1?label=&amp;message=arXiv&amp;color=a74743&amp;style=flat-square" alt="arXiv" height="18">
 - AI Agent Pull Requests on GitHub: Frequency, Structure, and Merge Conflict Rates. [[paper](<https://arxiv.org/abs/2607.04697>)] <img src="https://img.shields.io/static/v1?label=&amp;message=arXiv&amp;color=a74743&amp;style=flat-square" alt="arXiv" height="18">
-- AI for Games in the Foundation Model Era. [[paper](<https://arxiv.org/abs/2609.16679>)] <img src="https://img.shields.io/static/v1?label=&amp;message=arXiv&amp;color=a74743&amp;style=flat-square" alt="arXiv" height="18">
 - AI IDEs or Autonomous Agents? Measuring the Impact of Coding Agents on Software Development. [[paper](<https://arxiv.org/abs/2601.13597>)] <img src="https://img.shields.io/static/v1?label=&amp;message=arXiv&amp;color=a74743&amp;style=flat-square" alt="arXiv" height="18">
 - AI Writes Faster Than Humans Can Review: A Longitudinal Study of an Enterprise 2x Mandate. [[paper](<https://arxiv.org/abs/2607.01904v1>)] <img src="https://img.shields.io/static/v1?label=&amp;message=arXiv&amp;color=a74743&amp;style=flat-square" alt="arXiv" height="18">
 - AIDev: Studying AI Coding Agents on GitHub. [[paper](<https://arxiv.org/abs/2602.09185v1>)] <img src="https://img.shields.io/static/v1?label=&amp;message=MSR&amp;color=356887&amp;style=flat-square" alt="International Conference on Mining Software Repositories" height="18">
@@ -291,8 +291,6 @@ The problems that no current method or benchmark solves, with what is known abou
 - DeltaBox: Scaling Stateful AI Agents with Millisecond-Level Sandbox Checkpoint/Rollback. [[paper](<https://arxiv.org/abs/2605.22781v2>)] <img src="https://img.shields.io/static/v1?label=&amp;message=arXiv&amp;color=a74743&amp;style=flat-square" alt="arXiv" height="18">
 - DeNovoSWE: Scaling Long-Horizon Environments for Generating Entire Repositories from Scratch. [[paper](<https://arxiv.org/abs/2606.10728v2>)] <img src="https://img.shields.io/static/v1?label=&amp;message=arXiv&amp;color=a74743&amp;style=flat-square" alt="arXiv" height="18">
 - Detecting Malicious Agent Skills in the Wild using Attention. [[paper](<https://arxiv.org/abs/2606.23416v1>)] <img src="https://img.shields.io/static/v1?label=&amp;message=arXiv&amp;color=a74743&amp;style=flat-square" alt="arXiv" height="18">
-- Dialectical Structured Reasoning for Explainable Multimodal Fake News Detection. [[paper](<https://aclanthology.org/2026.findings-acl.1601/>)] <img src="https://img.shields.io/static/v1?label=&amp;message=Findings+of+ACL&amp;color=356887&amp;style=flat-square" alt="Findings of the Association for Computational Linguistics: ACL 2026" height="18">
-- DiffCoT: Diffusion-styled Chain-of-Thought Reasoning in LLMs. [[paper](<https://aclanthology.org/2026.findings-acl.1939/>)] <img src="https://img.shields.io/static/v1?label=&amp;message=Findings+of+ACL&amp;color=356887&amp;style=flat-square" alt="Findings of the Association for Computational Linguistics: ACL 2026" height="18">
 - Dive into Claude Code: The Design Space of Today's and Future AI Agent Systems. [[paper](<https://arxiv.org/abs/2604.14228v2>)] <img src="https://img.shields.io/static/v1?label=&amp;message=arXiv&amp;color=a74743&amp;style=flat-square" alt="arXiv" height="18">
 - Do Androids Dream of Breaking the Game? Systematically Auditing AI Agent Benchmarks with BenchJack. [[paper](<https://arxiv.org/abs/2605.12673v1>)] <img src="https://img.shields.io/static/v1?label=&amp;message=arXiv&amp;color=a74743&amp;style=flat-square" alt="arXiv" height="18">
 - Do Coding Agents Reuse Existing Code or Reinvent the Wheel? [[paper](<https://arxiv.org/abs/2609.35357v1>)] <img src="https://img.shields.io/static/v1?label=&amp;message=arXiv&amp;color=a74743&amp;style=flat-square" alt="arXiv" height="18">
@@ -310,7 +308,6 @@ The problems that no current method or benchmark solves, with what is known abou
 - EVOMAL: Self-Poisoning in Self-Evolving Coding Agents. [[paper](<https://arxiv.org/abs/2608.25776v1>)] <img src="https://img.shields.io/static/v1?label=&amp;message=arXiv&amp;color=a74743&amp;style=flat-square" alt="arXiv" height="18">
 - EvoWeb: A Benchmark for Coding Agents on Evolving Web Applications. [[paper](<https://arxiv.org/abs/2610.16402>)] <img src="https://img.shields.io/static/v1?label=&amp;message=arXiv&amp;color=a74743&amp;style=flat-square" alt="arXiv" height="18">
 - ExpeRepair: Dual-Memory Enhanced LLM-Based Repository-Level Program Repair. [[paper](<https://arxiv.org/abs/2506.10484v2>)] <img src="https://img.shields.io/static/v1?label=&amp;message=FSE&amp;color=356887&amp;style=flat-square" alt="ACM on Software Engineering" height="18">
-- ExplainHM++: Explainable Harmful Meme Detection With Retrieval-Augmented Debate Between Large Multimodal Models. [[paper](<https://doi.org/10.1109/TKDE.2025.3637552>)] <img src="https://img.shields.io/static/v1?label=&amp;message=IEEE+Transactions+on+Knowledge+and+Data+Engineering&amp;color=176b69&amp;style=flat-square" alt="IEEE Transactions on Knowledge and Data Engineering" height="18">
 - FailForge: Distilling Procedural Competence from Persistent Failures into Code Agents. [[paper](<https://arxiv.org/abs/2608.08570v1>)] <img src="https://img.shields.io/static/v1?label=&amp;message=arXiv&amp;color=a74743&amp;style=flat-square" alt="arXiv" height="18">
 - FeatureArc: Benchmarking Coding Agents on Evolving Features. [[paper](<https://arxiv.org/abs/2610.37434>)] <img src="https://img.shields.io/static/v1?label=&amp;message=arXiv&amp;color=a74743&amp;style=flat-square" alt="arXiv" height="18">
 - FeatureBench: Benchmarking Agentic Coding for Complex Feature Development. [[paper](<https://openreview.net/forum?id=41xrZ3uGuI>)] <img src="https://img.shields.io/static/v1?label=&amp;message=ICLR&amp;color=356887&amp;style=flat-square" alt="The Fourteenth International Conference on Learning Representations" height="18">
@@ -444,10 +441,8 @@ The problems that no current method or benchmark solves, with what is known abou
 - To Run or Not to Run: Analyzing the Cost-Effectiveness of Code Execution in LLM-Based Program Repair. [[paper](<https://arxiv.org/abs/2606.26978v1>)] <img src="https://img.shields.io/static/v1?label=&amp;message=ISSTA&amp;color=356887&amp;style=flat-square" alt="ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA 2026)" height="18">
 - Token Reduction Is Not Cost Reduction. [[paper](<https://arxiv.org/abs/2607.12161v5>)] <img src="https://img.shields.io/static/v1?label=&amp;message=arXiv&amp;color=a74743&amp;style=flat-square" alt="arXiv" height="18">
 - Tokenomics: Quantifying Where Tokens Are Used in Agentic Software Engineering. [[paper](<https://arxiv.org/abs/2601.14470v1>)] <img src="https://img.shields.io/static/v1?label=&amp;message=arXiv&amp;color=a74743&amp;style=flat-square" alt="arXiv" height="18">
-- Toward Recursive Self-Improvement in Physical AI. [[paper](<https://arxiv.org/abs/2610.29677>)] <img src="https://img.shields.io/static/v1?label=&amp;message=arXiv&amp;color=a74743&amp;style=flat-square" alt="arXiv" height="18">
 - Toward Training Superintelligent Software Agents through Self-Play SWE-RL. [[paper](<https://arxiv.org/abs/2512.18552v3>)] <img src="https://img.shields.io/static/v1?label=&amp;message=ICML&amp;color=356887&amp;style=flat-square" alt="International Conference on Machine Learning" height="18">
 - Towards a Science of AI Agent Reliability. [[paper](<https://arxiv.org/abs/2602.16666v3>)] <img src="https://img.shields.io/static/v1?label=&amp;message=ICML&amp;color=356887&amp;style=flat-square" alt="International Conference on Machine Learning" height="18">
-- Towards Comprehensive Stage-wise Benchmarking of Large Language Models in Fact-Checking. [[paper](<https://arxiv.org/abs/2601.02669>)] <img src="https://img.shields.io/static/v1?label=&amp;message=arXiv&amp;color=a74743&amp;style=flat-square" alt="arXiv" height="18">
 - Towards Long-Horizon Agents: A Survey. [[paper](<https://github.com/RUC-NLPIR/Awesome-Long-Horizon-Agents>)] <img src="https://img.shields.io/static/v1?label=&amp;message=Other&amp;color=596367&amp;style=flat-square" alt="Other" height="18">
 - TRACE: Capability-Targeted Agentic Training. [[paper](<https://arxiv.org/abs/2604.05336v2>)] <img src="https://img.shields.io/static/v1?label=&amp;message=arXiv&amp;color=a74743&amp;style=flat-square" alt="arXiv" height="18">
 - TraceLab: Characterizing Coding Agent Workloads for LLM Serving. [[paper](<https://arxiv.org/abs/2606.30560v2>)] <img src="https://img.shields.io/static/v1?label=&amp;message=arXiv&amp;color=a74743&amp;style=flat-square" alt="arXiv" height="18">
@@ -471,13 +466,12 @@ The problems that no current method or benchmark solves, with what is known abou
 <a id="year-2025"></a>
 
 <details>
-<summary><strong>2025</strong> &middot; 119 references</summary>
+<summary><strong>2025</strong> &middot; 115 references</summary>
 
 - "Your AI, My Shell": Demystifying Prompt Injection Attacks on Agentic AI Coding Editors. [[paper](<https://arxiv.org/abs/2509.22040v2>)] <img src="https://img.shields.io/static/v1?label=&amp;message=arXiv&amp;color=a74743&amp;style=flat-square" alt="arXiv" height="18">
 - A Comprehensive Empirical Evaluation of Agent Frameworks on Code-centric Software Engineering Tasks. [[paper](<https://arxiv.org/abs/2511.00872>)] <img src="https://img.shields.io/static/v1?label=&amp;message=arXiv&amp;color=a74743&amp;style=flat-square" alt="arXiv" height="18">
 - A Self-Improving Coding Agent. [[paper](<https://arxiv.org/abs/2504.15228>)] <img src="https://img.shields.io/static/v1?label=&amp;message=arXiv&amp;color=a74743&amp;style=flat-square" alt="arXiv" height="18">
 - A Survey on Code Generation with LLM-based Agents. [[paper](<https://arxiv.org/abs/2508.00083>)] <img src="https://img.shields.io/static/v1?label=&amp;message=arXiv&amp;color=a74743&amp;style=flat-square" alt="arXiv" height="18">
-- AdamMeme: Adaptively Probe the Reasoning Capacity of Multimodal Large Language Models on Harmfulness. [[paper](<https://aclanthology.org/2025.acl-long.213/>)] <img src="https://img.shields.io/static/v1?label=&amp;message=ACL&amp;color=356887&amp;style=flat-square" alt="Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)" height="18">
 - Adaptive Attacks Break Defenses Against Indirect Prompt Injection Attacks on LLM Agents. [[paper](<https://aclanthology.org/2025.findings-naacl.395/>)] <img src="https://img.shields.io/static/v1?label=&amp;message=Findings+of+NAACL&amp;color=356887&amp;style=flat-square" alt="Findings of the Association for Computational Linguistics: NAACL 2025" height="18">
 - Agent Workflow Memory. [[paper](<https://proceedings.mlr.press/v267/wang25bx.html>)] <img src="https://img.shields.io/static/v1?label=&amp;message=ICML&amp;color=356887&amp;style=flat-square" alt="International Conference on Machine Learning" height="18">
 - Agent-RLVR: Training Software Engineering Agents via Guidance and Environment Rewards. [[paper](<https://arxiv.org/abs/2506.11425v2>)] <img src="https://img.shields.io/static/v1?label=&amp;message=arXiv&amp;color=a74743&amp;style=flat-square" alt="arXiv" height="18">
@@ -509,7 +503,6 @@ The problems that no current method or benchmark solves, with what is known abou
 - EnvBench: A Benchmark for Automated Environment Setup. [[paper](<https://arxiv.org/abs/2503.14443v1>)] <img src="https://img.shields.io/static/v1?label=&amp;message=arXiv&amp;color=a74743&amp;style=flat-square" alt="arXiv" height="18">
 - Establishing Best Practices for Building Rigorous Agentic Benchmarks. [[paper](<https://arxiv.org/abs/2507.02825v5>)] <img src="https://img.shields.io/static/v1?label=&amp;message=arXiv&amp;color=a74743&amp;style=flat-square" alt="arXiv" height="18">
 - EvilGenie: A Reward Hacking Benchmark. [[paper](<https://arxiv.org/abs/2511.21654v2>)] <img src="https://img.shields.io/static/v1?label=&amp;message=arXiv&amp;color=a74743&amp;style=flat-square" alt="arXiv" height="18">
-- FACT-AUDIT: An Adaptive Multi-Agent Framework for Dynamic Fact-Checking Evaluation of Large Language Models. [[paper](<https://aclanthology.org/2025.acl-long.17/>)] <img src="https://img.shields.io/static/v1?label=&amp;message=ACL&amp;color=356887&amp;style=flat-square" alt="Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)" height="18">
 - FEA-Bench: A Benchmark for Evaluating Repository-Level Code Generation for Feature Implementation. [[paper](<https://arxiv.org/abs/2503.06680v2>)] <img src="https://img.shields.io/static/v1?label=&amp;message=ACL&amp;color=356887&amp;style=flat-square" alt="Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)" height="18">
 - FreshBrew: A Benchmark for Evaluating AI Agents on Java Code Migration. [[paper](<https://arxiv.org/abs/2510.04852>)] <img src="https://img.shields.io/static/v1?label=&amp;message=arXiv&amp;color=a74743&amp;style=flat-square" alt="arXiv" height="18">
 - From Knowledge to Noise: CTIM-Rover and the Pitfalls of Episodic Memory in Software Engineering Agents. [[paper](<https://arxiv.org/abs/2505.23422v1>)] <img src="https://img.shields.io/static/v1?label=&amp;message=arXiv&amp;color=a74743&amp;style=flat-square" alt="arXiv" height="18">
@@ -527,10 +520,8 @@ The problems that no current method or benchmark solves, with what is known abou
 - MaintainCoder: Maintainable Code Generation Under Dynamic Requirements. [[paper](<https://arxiv.org/abs/2503.24260>)] <img src="https://img.shields.io/static/v1?label=&amp;message=arXiv&amp;color=a74743&amp;style=flat-square" alt="arXiv" height="18">
 - Measuring AI Ability to Complete Long Software Tasks. [[paper](<https://arxiv.org/abs/2503.14499v4>)] <img src="https://img.shields.io/static/v1?label=&amp;message=NeurIPS&amp;color=356887&amp;style=flat-square" alt="Advances in Neural Information Processing Systems 38" height="18">
 - Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity. [[paper](<https://arxiv.org/abs/2507.09089v2>)] <img src="https://img.shields.io/static/v1?label=&amp;message=arXiv&amp;color=a74743&amp;style=flat-square" alt="arXiv" height="18">
-- MemeArena: Automating Context-Aware Unbiased Evaluation of Harmfulness Understanding for Multimodal Large Language Models. [[paper](<https://aclanthology.org/2025.emnlp-main.890/>)] <img src="https://img.shields.io/static/v1?label=&amp;message=EMNLP&amp;color=356887&amp;style=flat-square" alt="2025 Conference on Empirical Methods in Natural Language Processing" height="18">
 - MemoryGraft: Persistent Compromise of LLM Agents via Poisoned Experience Retrieval. [[paper](<https://arxiv.org/abs/2512.16962v1>)] <img src="https://img.shields.io/static/v1?label=&amp;message=arXiv&amp;color=a74743&amp;style=flat-square" alt="arXiv" height="18">
 - MigrationBench: Repository-Level Code Migration Benchmark from Java 8. [[paper](<https://arxiv.org/abs/2505.09569>)] <img src="https://img.shields.io/static/v1?label=&amp;message=arXiv&amp;color=a74743&amp;style=flat-square" alt="arXiv" height="18">
-- MM-CRITIC: A Holistic Evaluation of Large Multimodal Models as Multimodal Critique. [[paper](<https://aclanthology.org/2025.findings-emnlp.733/>)] <img src="https://img.shields.io/static/v1?label=&amp;message=Findings+of+EMNLP&amp;color=356887&amp;style=flat-square" alt="Findings of the Association for Computational Linguistics: EMNLP 2025" height="18">
 - Multi-SWE-bench: A Multilingual Benchmark for Issue Resolving. [[paper](<https://arxiv.org/abs/2504.02605v1>)] <img src="https://img.shields.io/static/v1?label=&amp;message=arXiv&amp;color=a74743&amp;style=flat-square" alt="arXiv" height="18">
 - NL2Repo-Bench: Towards Long-Horizon Repository Generation Evaluation of Coding Agents. [[paper](<https://arxiv.org/abs/2512.12730v2>)] <img src="https://img.shields.io/static/v1?label=&amp;message=arXiv&amp;color=a74743&amp;style=flat-square" alt="arXiv" height="18">
 - On the Use of Agentic Coding Manifests: An Empirical Study of Claude Code. [[paper](<https://arxiv.org/abs/2509.14744v1>)] <img src="https://img.shields.io/static/v1?label=&amp;message=International+Conference+on+Product-Focused+Software+Process+Improvement+%28PROFES+2025%29&amp;color=356887&amp;style=flat-square" alt="International Conference on Product-Focused Software Process Improvement (PROFES 2025)" height="18">
@@ -598,7 +589,7 @@ The problems that no current method or benchmark solves, with what is known abou
 <a id="year-2024"></a>
 
 <details>
-<summary><strong>2024</strong> &middot; 40 references</summary>
+<summary><strong>2024</strong> &middot; 38 references</summary>
 
 - A Large-Scale Survey on the Usability of AI Programming Assistants: Successes and Challenges. [[paper](<https://arxiv.org/abs/2303.17125v2>)] <img src="https://img.shields.io/static/v1?label=&amp;message=ICSE&amp;color=356887&amp;style=flat-square" alt="IEEE/ACM 46th International Conference on Software Engineering" height="18">
 - AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents. [[paper](<https://arxiv.org/abs/2406.13352v3>)] <img src="https://img.shields.io/static/v1?label=&amp;message=arXiv&amp;color=a74743&amp;style=flat-square" alt="arXiv" height="18">
@@ -637,8 +628,6 @@ The problems that no current method or benchmark solves, with what is known abou
 - SWE-Search: Enhancing Software Agents with Monte Carlo Tree Search and Iterative Refinement. [[paper](<https://arxiv.org/abs/2410.20285v6>)] <img src="https://img.shields.io/static/v1?label=&amp;message=arXiv&amp;color=a74743&amp;style=flat-square" alt="arXiv" height="18">
 - SWT-Bench: Testing and Validating Real-World Bug-Fixes with Code Agents. [[paper](<https://proceedings.neurips.cc/paper_files/paper/2024/hash/94f093b41fc2666376fb1f667fe282f3-Abstract-Conference.html>)] <img src="https://img.shields.io/static/v1?label=&amp;message=NeurIPS&amp;color=356887&amp;style=flat-square" alt="Advances in Neural Information Processing Systems" height="18">
 - The Task Shield: Enforcing Task Alignment to Defend Against Indirect Prompt Injection in LLM Agents. [[paper](<https://arxiv.org/abs/2412.16682v1>)] <img src="https://img.shields.io/static/v1?label=&amp;message=arXiv&amp;color=a74743&amp;style=flat-square" alt="arXiv" height="18">
-- Towards Explainable Harmful Meme Detection through Multimodal Debate between Large Language Models. [[paper](<https://doi.org/10.1145/3589334.3645381>)] <img src="https://img.shields.io/static/v1?label=&amp;message=WWW&amp;color=356887&amp;style=flat-square" alt="ACM on Web Conference 2024" height="18">
-- Towards Low-Resource Harmful Meme Detection with LMM Agents. [[paper](<https://aclanthology.org/2024.emnlp-main.136/>)] <img src="https://img.shields.io/static/v1?label=&amp;message=EMNLP&amp;color=356887&amp;style=flat-square" alt="2024 Conference on Empirical Methods in Natural Language Processing" height="18">
 - WizardCoder: Empowering Code Large Language Models with Evol-Instruct. [[paper](<https://openreview.net/forum?id=UnUwSIgK5W>)] <img src="https://img.shields.io/static/v1?label=&amp;message=ICLR&amp;color=356887&amp;style=flat-square" alt="The Twelfth International Conference on Learning Representations" height="18">
 
 </details>
@@ -876,12 +865,12 @@ Thanks to everyone who has improved the project.
 If you find the survey or the reference list useful, please cite:
 
 ```bibtex
-@misc{li2026longhorizonswe,
-  title        = {Long-Horizon Software Engineering Agents: From Tasks to Projects},
-  author       = {Li, Yanlin and Ju, Tianjie and Li, Kaixin and Tian, Yuchen and Cao, Shidong and Huang, Zhiyong and Chen, Yanyu and Jian, Xiangru and Yang, Yan and Zhou, Pengfei and Luo, Meng and Luo, Ziyang and Lin, Hongzhan},
-  year         = {2026},
-  howpublished = {\url{https://github.com/LongHorizonSWE/Awesome-LongHorizonSWE}},
-  note         = {Manuscript}
+@article{li2026longhorizonswe,
+  title   = {From Tasks to Projects: Long-Horizon Software Engineering Agents},
+  author  = {Li, Yanlin and Ju, Tianjie and Li, Kaixin and Tian, Yuchen and Cao, Shidong and Huang, Zhiyong and Chen, Yanyu and Jian, Xiangru and Yang, Yan and Zhou, Pengfei and Luo, Meng and Luo, Ziyang and Lin, Hongzhan},
+  journal = {arXiv preprint arXiv:2612.21569},
+  year    = {2026},
+  url     = {https://arxiv.org/abs/2612.21569}
 }
 ```
 
